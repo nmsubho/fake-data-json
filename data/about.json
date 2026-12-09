@@ -1,14 +1,14 @@
 {
   "name": "Md. Nagib Mahfuz Subho",
   "address": {
-    "present": "Mirpur, Dhaka",
+    "present": "Mirpur-12, Dhaka",
     "permanent": "Kushtia"
   },
   "about_me": {
-    "short": "Senior Software Engineer · Full-Stack (React · Next.js · Node.js). Delivering scalable web products across fintech & enterprise, building end-to-end solutions.",
-    "details1": "I'm a full-stack software engineer with 6+ years of experience building production-grade web applications — from pixel-perfect frontends to resilient backend APIs. I hail from Kushtia and hold a BSc. in Information and Communication Engineering from Pabna University of Science and Technology.",
-    "details2": "My core stack is JavaScript/TypeScript across the entire product surface: React, Next.js, and Angular on the frontend; Node.js and Express.js on the backend; PostgreSQL, MySQL, and MongoDB for data persistence; and AWS services including Lambda and Cognito for scalable serverless architectures and authentication.",
-    "details3": "I've worked across the full delivery lifecycle — from initial architecture and API design to performance tuning, code review, and deployment. Currently at nFACT, a B2B IoT service provider marketplace for the commercial building industry, I lead frontend development: architecting a scalable React component library, implementing AWS Cognito authentication with multi-factor auth, integrating Google Maps API, and mentoring junior developers.",
+    "short": "Senior Software Engineer · Full-Stack (React · Next.js · Node.js). Leading the frontend of nFACT, a B2B vendor management & compliance platform, and building end-to-end web products on AWS.",
+    "details1": "I'm a full-stack software engineer with nearly 5 years of experience building production-grade web applications — from pixel-perfect frontends to resilient backend APIs. I hail from Kushtia and hold a BSc. in Information and Communication Engineering from Pabna University of Science and Technology.",
+    "details2": "My core stack is JavaScript/TypeScript across the entire product surface: React, Next.js, and Angular on the frontend with React Query, Tailwind CSS, shadcn/ui and Material UI; Node.js, Express.js and the Serverless Framework on the backend; PostgreSQL, MySQL, and MongoDB for data persistence; and AWS services including Lambda, API Gateway, Cognito, S3 and Amplify for scalable serverless architectures and authentication.",
+    "details3": "I've worked across the full delivery lifecycle — from initial architecture and API design to performance tuning, code review, and deployment. Currently at Strivenith Ventures, I lead frontend development of nFACT, a two-sided B2B platform for vendor management, compliance and field-service coverage: owning architecture and code review across 20+ modules, upgrading to React 19 and React Router v7, building an AI assistant with streaming chat, implementing AWS Cognito authentication with MFA and role-based access control, integrating Google Maps coverage views, and mentoring developers.",
     "details4": "What drives me is shipping software that actually works at scale: fast, maintainable, and built with the end user in mind. I care deeply about clean code, thoughtful API contracts, and interfaces that feel effortless. Open to connecting with product teams working on challenging, high-impact problems."
   },
   "job": {
@@ -46,6 +46,12 @@
       "Angular",
       70,
       "#dd0031",
+      null
+    ],
+    [
+      "React Query",
+      80,
+      "#ff4154",
       null
     ],
     [
@@ -97,7 +103,7 @@
       null
     ],
     [
-      "AWS (Lambda, Cognito)",
+      "AWS (Lambda, Cognito, S3)",
       75,
       "#ff9900",
       null
@@ -119,30 +125,6 @@
       85,
       "#00782c",
       null
-    ],
-    [
-      "React Bootstrap",
-      85,
-      "#e6785a",
-      null
-    ],
-    [
-      "HTML",
-      90,
-      "#b87333",
-      null
-    ],
-    [
-      "CSS",
-      85,
-      "#c203fc",
-      null
-    ],
-    [
-      "Bootstrap",
-      85,
-      "#7952b3",
-      null
     ]
   ],
   "typed_skills": [
@@ -153,10 +135,11 @@
     "Expert in TypeScript",
     "Expert in Node.js",
     "Expert in Express.js",
+    "Expert in React Query",
     "Expert in Redux",
     "Expert in Material UI",
     "Expert in Tailwind CSS",
-    "Experienced with AWS Lambda & Cognito",
+    "Experienced with AWS Lambda, Cognito & S3",
     "Experienced with Google Maps API",
     "Good Understanding of PostgreSQL & MySQL",
     "Good Understanding of MongoDB",
