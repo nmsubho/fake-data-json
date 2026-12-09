@@ -192,6 +192,18 @@
   ],
   "projects": [
     {
+      "id": 11,
+      "screens": [],
+      "name": "nFACT",
+      "type": "B2B vendor management & compliance platform",
+      "short_des": "nFACT is a two-sided B2B platform for vendor management, compliance and field-service coverage, connecting customers with vendors and technicians across customer, vendor and admin portals.",
+      "technology": "React 19, TypeScript, React Router v7, React Query, Tailwind CSS, Node.js, AWS Lambda, Serverless Framework, AWS Cognito, Amplify, S3, PostgreSQL, Sequelize, Vercel AI SDK, Google Maps API",
+      "contributions": "I lead the frontend of nFACT, owning its architecture and code review across the customer, vendor and admin portals (20+ modules). I upgraded the app to React 19 and migrated React Router from v5 to v7, built an AI assistant with streaming chat using the Vercel AI SDK, implemented AWS Cognito/Amplify authentication with MFA and role-based access control, Google Maps coverage views, Excel bulk uploads and compliance workflows, and added CI typechecking and pre-commit hooks. On the backend, I built TypeScript services on AWS Lambda with PostgreSQL and Sequelize, including a notification system with scheduled email digests, S3 document handling, vendor search, service area, technician and vendor invitation APIs, and an activity log.",
+      "live": "https://nfact.com/",
+      "server": null,
+      "client": null
+    },
+    {
       "id": 10,
       "screens": [
         "https://i.ibb.co/bWNT6LM/Screenshot-2023-04-29-at-3-17-00-PM.png",
