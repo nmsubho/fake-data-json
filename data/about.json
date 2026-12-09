@@ -268,22 +268,6 @@
       "live": "https://ehsanmarketing.com/",
       "server": null,
       "client": null
-    },
-    {
-      "id": 4,
-      "screens": [
-        "https://i.ibb.co/nBv6ZrZ/project-1-1.png",
-        "https://i.ibb.co/qF2dYsk/project-1-2.png",
-        "https://i.ibb.co/kGnXXfn/project-1-3.png"
-      ],
-      "name": "As-Sunnah Pathagar",
-      "type": "Book Delivery Services",
-      "short_des": "This website was created as one of personal projects. It's main functionalities are store information of books from a library and allow users to request a book online.",
-      "technology": "React Js, Material UI, Tailwind CSS, Firebase, Node JS, Express.js, MongoDB, Heroku.",
-      "contributions": "I have extensive experience working on both the frontend and backend aspects of this project. I used ReactJS, Tailwind CSS and Material UI to develop the frontend. On the backend, I used Node.js, MongoDB as the database management system and Firebase. I also used Firebase for authentication purposes and developed highly optimized APIs to enhance performance with other developers.",
-      "live": "https://as-sunnah-pathagar.web.app/",
-      "server": "https://github.com/nmso2/as-sunnah-pathagar-server",
-      "client": "https://github.com/nmso2/as-sunnah-pathagar-client"
     }
   ]
 }
