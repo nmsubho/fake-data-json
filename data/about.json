@@ -176,7 +176,15 @@
   "projects": [
     {
       "id": 11,
-      "screens": [],
+      "screens": [
+        "https://ibb.co.com/bjrqKgSd",
+        "https://ibb.co.com/JRrhLrZG",
+        "https://ibb.co.com/1YJJ0bh9",
+        "https://ibb.co.com/My9jMq7W",
+        "https://ibb.co.com/5hP7SX23",
+        "https://ibb.co.com/8gwZdny0",
+        "https://ibb.co.com/GfJRvbc9"
+      ],
       "name": "nFACT",
       "type": "B2B vendor management & compliance platform",
       "short_des": "nFACT is a two-sided B2B platform for vendor management, compliance and field-service coverage, connecting customers with vendors and technicians across customer, vendor and admin portals.",
